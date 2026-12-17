@@ -21,7 +21,7 @@ android {
         minSdk = 24
         targetSdk = compileSdk
 
-        versionName = "12.2.0"
+        versionName = "12.2.1"
         versionCode = 1
     }
 
@@ -46,5 +46,5 @@ android {
 dependencies {
 
     // Nutrient is published to Maven Central, so no custom repository setup is required.
-    implementation("io.nutrient:nutrient-android-sdk:12.2.0")
+    implementation("io.nutrient:nutrient-android-sdk:12.2.1")
 }
